@@ -277,7 +277,7 @@ function home(){
  </section>
  <section class="catalog" id="catalogo" aria-labelledby="catalog-title">
   <div class="catalog-head"><div><h2 id="catalog-title">${et("catalogTitle",SITE.catalogTitle)}</h2></div>
-   <button class="catalog-help" id="catalog-help-toggle" type="button" aria-label="Recolher orientação de busca" aria-expanded="true" aria-controls="catalog-help-copy"><span class="catalog-prompt-symbol" aria-hidden="true">⌕</span><span class="catalog-help-copy" id="catalog-help-copy"><strong>Explore o CATAUlogo</strong><span>Use a busca e os filtros para encontrar animais por nome, localização, espécie ou situação.</span></span></button>
+   <button class="catalog-help" id="catalog-help-toggle" type="button" aria-label="Recolher orientação de busca" aria-expanded="true" aria-controls="catalog-help-copy"><span class="catalog-prompt-symbol" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="10.8" cy="10.8" r="6.4"/><path d="m15.5 15.5 4.2 4.2"/></svg></span><span class="catalog-help-copy" id="catalog-help-copy"><strong>Explore o CATAUlogo</strong><span>Use a busca e os filtros para encontrar animais por nome, localização, espécie ou situação.</span></span></button>
   </div>
   <div class="toolbar">
    <label><span class="hidden">Buscar animal por nome</span><input id="q" class="field" type="search" data-site-edit-input="searchPlaceholder" placeholder="${esc(SITE.searchPlaceholder||"⌕  Buscar pelo nome do animal")}" aria-label="Buscar animal pelo nome" autocomplete="off" value="${esc(busca)}"></label>
