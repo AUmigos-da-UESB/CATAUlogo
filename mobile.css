@@ -575,37 +575,48 @@
     display:inline-flex!important;
     align-items:center!important;
     justify-content:center!important;
-    width:28px!important;
-    min-width:28px!important;
-    max-width:28px!important;
-    height:28px!important;
-    min-height:28px!important;
+    width:30px!important;
+    min-width:30px!important;
+    max-width:30px!important;
+    height:30px!important;
+    min-height:30px!important;
     padding:0!important;
     border-radius:50%!important;
     gap:0!important;
     box-sizing:border-box!important;
   }
+  /* Neutraliza o posicionamento absoluto herdado de .sp: ele deslocava
+     o desenho para fora do centro da bolinha. */
   #app #catalogo #grid .card .ph .card-species-icon .sp{
-    display:inline-flex!important;
+    position:static!important;
+    inset:auto!important;
+    display:flex!important;
     align-items:center!important;
     justify-content:center!important;
     width:100%!important;
     height:100%!important;
     min-height:0!important;
+    margin:0!important;
     padding:0!important;
+    border:0!important;
+    border-radius:inherit!important;
     gap:0!important;
+    box-sizing:border-box!important;
     font-size:0!important;
     line-height:0!important;
   }
   #app #catalogo #grid .card .ph .card-species-icon .sp svg{
     display:block!important;
-    width:17px!important;
-    height:17px!important;
-    min-width:17px!important;
-    flex:0 0 17px!important;
+    width:19px!important;
+    height:19px!important;
+    min-width:19px!important;
+    min-height:19px!important;
+    margin:0!important;
+    padding:0!important;
+    flex:0 0 19px!important;
   }
 
-  /* Editar e apagar ficam menores, mantendo área de toque uniforme. */
+  /* Aumenta discretamente os dois controles administrativos e seus símbolos. */
   #app #catalogo #grid .card .ph .card-actions{
     top:7px!important;
     right:7px!important;
@@ -615,19 +626,19 @@
     display:inline-flex!important;
     align-items:center!important;
     justify-content:center!important;
-    width:26px!important;
-    min-width:26px!important;
-    max-width:26px!important;
-    height:26px!important;
-    min-height:26px!important;
-    max-height:26px!important;
+    width:28px!important;
+    min-width:28px!important;
+    max-width:28px!important;
+    height:28px!important;
+    min-height:28px!important;
+    max-height:28px!important;
     padding:0!important;
     box-sizing:border-box!important;
   }
   #app #catalogo #grid .card .ph .card-actions button svg{
     display:block!important;
-    width:13px!important;
-    height:13px!important;
-    flex:0 0 13px!important;
+    width:15px!important;
+    height:15px!important;
+    flex:0 0 15px!important;
   }
 }
