@@ -91,3 +91,44 @@
  #site-header .site-header-inner{padding:0 11px!important}
  #site-header .desktop-version{font-size:8px!important;padding:4px 7px!important}
 }
+
+/* Navegação por seções: cada área funciona como uma tela independente no mobile. */
+@media (max-width:620px){
+  #app > .hero,
+  #app > .catalog,
+  #app > .about,
+  #app > .vol,
+  #app > .coming,
+  #app > footer{
+    display:none!important;
+  }
+  #app > .hero.mobile-tab-active{display:flex!important}
+  #app > .catalog.mobile-tab-active,
+  #app > .about.mobile-tab-active,
+  #app > .vol.mobile-tab-active,
+  #app > .coming.mobile-tab-active,
+  #app > footer.mobile-tab-active{display:block!important}
+  #app > .mobile-tab-active{
+    min-height:calc(100svh - 130px);
+    animation:mobilePanelIn .18s ease-out both;
+  }
+  @keyframes mobilePanelIn{
+    from{opacity:.72;transform:translateY(5px)}
+    to{opacity:1;transform:translateY(0)}
+  }
+  .mobile-bottom-nav a{position:relative}
+  .mobile-bottom-nav a[aria-current="page"]::before{
+    content:"";
+    position:absolute;
+    top:-7px;
+    left:25%;
+    right:25%;
+    height:2px;
+    border-radius:2px;
+    background:var(--blue);
+  }
+  body{scroll-behavior:smooth}
+}
+@media (prefers-reduced-motion:reduce){
+  #app > .mobile-tab-active{animation:none!important}
+}
