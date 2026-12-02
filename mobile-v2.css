@@ -446,3 +446,37 @@
     object-fit:cover!important;
   }
 }
+
+/* Correção definitiva do selo mobile e do controle administrativo. */
+@media(max-width:620px){
+  #site-header .desktop-version{display:none!important}
+  #site-header .mobile-version-badge{
+    order:4!important;
+    display:inline-flex!important;
+    align-items:center!important;
+    justify-content:center!important;
+    box-sizing:border-box!important;
+    height:36px!important;
+    min-height:36px!important;
+    padding:0 12px!important;
+    flex:0 0 auto!important;
+    border:1px solid rgba(169,186,210,.32)!important;
+    border-radius:999px!important;
+    background:rgba(169,186,210,.12)!important;
+    color:var(--blue,#a9bad2)!important;
+    font:650 9px/1 Figtree,sans-serif!important;
+    letter-spacing:.045em!important;
+    white-space:nowrap!important;
+  }
+  #site-header .mobile-admin-controls-toggle{order:2!important}
+  #site-header .mobile-admin-entry{order:3!important}
+  body.mobile-admin-controls-hidden #fab,
+  body.mobile-admin-controls-hidden .fab{
+    display:none!important;
+    visibility:hidden!important;
+    pointer-events:none!important;
+  }
+}
+@media(min-width:621px){
+  #site-header .mobile-version-badge{display:none!important}
+}
