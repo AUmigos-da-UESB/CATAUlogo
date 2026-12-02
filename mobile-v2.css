@@ -294,3 +294,40 @@
   #site-header .mobile-admin-entry{display:none!important}
 }
 
+/* Controle de exibição da barra administrativa — somente mobile. */
+@media(max-width:620px){
+  #site-header .mobile-admin-controls-toggle{
+    display:none!important;
+    order:2!important;
+    flex:0 0 34px!important;
+    width:34px!important;
+    min-width:34px!important;
+    height:34px!important;
+    min-height:34px!important;
+    padding:0!important;
+    margin:0!important;
+    align-items:center!important;
+    justify-content:center!important;
+    border:1px solid rgba(169,186,210,.32)!important;
+    border-radius:999px!important;
+    background:rgba(169,186,210,.12)!important;
+    color:var(--blue,#a9bad2)!important;
+    box-shadow:none!important;
+    z-index:102!important;
+  }
+  body.isadm #site-header .mobile-admin-controls-toggle{display:inline-flex!important}
+  #site-header .mobile-admin-entry{order:3!important}
+  #site-header .desktop-version{order:4!important}
+  #site-header .mobile-admin-controls-toggle svg{
+    width:17px!important;height:17px!important;
+    fill:none!important;stroke:currentColor!important;stroke-width:1.8!important;
+    stroke-linecap:round!important;stroke-linejoin:round!important;
+  }
+  #site-header .mobile-admin-controls-toggle .icon-eye-off{display:none!important}
+  body.mobile-admin-controls-hidden #site-header .mobile-admin-controls-toggle .icon-eye{display:none!important}
+  body.mobile-admin-controls-hidden #site-header .mobile-admin-controls-toggle .icon-eye-off{display:block!important}
+  body.mobile-admin-controls-hidden #fab{display:none!important}
+}
+@media(min-width:621px){
+  #site-header .mobile-admin-controls-toggle{display:none!important}
+}
