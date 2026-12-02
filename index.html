@@ -13,6 +13,21 @@
 <link rel="stylesheet" href="hero-interface.css?v=coming-secondary-color-20261103">
 <link rel="stylesheet" href="fixes.css?v=header-grid-arrow-fix-20261122">
 <link rel="stylesheet" href="mobile.css?v=card-status-row-left-20261125">
+<script>
+(function(){
+ var params=new URLSearchParams(location.search);
+ var choice=params.get("view");
+ var mobile=window.matchMedia("(max-width: 620px)").matches;
+ if(choice==="desktop"&&mobile)return;
+ if(choice==="mobile"&&!location.pathname.endsWith("/mobile/")){
+  location.replace(new URL("mobile/?view=mobile"+(location.hash||""),location.href).href);
+  return;
+ }
+ if(!choice&&mobile&&!location.pathname.includes("/mobile/")){
+  location.replace(new URL("mobile/"+(location.search||"")+(location.hash||""),location.href).href);
+ }
+})();
+</script>
 </head>
 <body class="app-loading">
 <header id="site-header">
