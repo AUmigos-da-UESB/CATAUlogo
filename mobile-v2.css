@@ -480,3 +480,71 @@
 @media(min-width:621px){
   #site-header .mobile-version-badge{display:none!important}
 }
+
+/* Remoção dos divisores visuais do destaque — exclusivamente mobile. */
+@media(max-width:620px){
+  #app > .hero,
+  #app > .hero .hero-copy,
+  #app > .hero .actions,
+  #app > .hero .stats,
+  #app > .hero .hero-visual,
+  #app > .hero .photo-caption{
+    border:0!important;
+    border-top:0!important;
+    border-bottom:0!important;
+    box-shadow:none!important;
+    outline:0!important;
+  }
+  #app > .hero .hero-copy::before,
+  #app > .hero .hero-copy::after,
+  #app > .hero .actions::before,
+  #app > .hero .actions::after,
+  #app > .hero .stats::before,
+  #app > .hero .stats::after,
+  #app > .hero .hero-visual::before,
+  #app > .hero .hero-visual::after,
+  #app > .hero .photo-caption::before,
+  #app > .hero .photo-caption::after{
+    content:none!important;
+    display:none!important;
+    border:0!important;
+  }
+  #app > .hero .photo-caption{
+    display:grid!important;
+    grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;
+    align-items:start!important;
+    gap:10px!important;
+    padding:10px 2px 0!important;
+  }
+  #app > .hero .photo-credit{
+    grid-column:2!important;
+    justify-self:stretch!important;
+    align-self:start!important;
+    display:flex!important;
+    flex-direction:column!important;
+    align-items:flex-end!important;
+    justify-content:flex-start!important;
+    width:100%!important;
+    min-width:0!important;
+    margin:0!important;
+    padding:0!important;
+    text-align:right!important;
+  }
+  #app > .hero .photo-credit>span,
+  #app > .hero .photo-credit>strong{
+    display:block!important;
+    width:100%!important;
+    max-width:100%!important;
+    margin:0!important;
+    padding:0!important;
+    text-align:right!important;
+    align-self:stretch!important;
+  }
+  #app > .hero .photo-credit strong{
+    overflow-wrap:anywhere!important;
+    word-break:normal!important;
+  }
+  #app > .hero .photo-credit #photo-credit-year{
+    text-align:right!important;
+  }
+}
