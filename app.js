@@ -380,7 +380,7 @@ function rAdm(){
  if(out)out.style.display="inline-flex";
  const a=document.getElementById("fadd"),b=document.getElementById("fadm");
  if(a)a.style.display="inline-flex";
- if(b)b.style.display="none";
+ if(b)b.style.display="inline-flex";
  const t=document.getElementById("ftext");
  if(t){t.style.display="inline-flex";forceFtextGradient(t)}
  const be=document.getElementById("bedit");
