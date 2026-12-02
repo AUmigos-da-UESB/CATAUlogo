@@ -132,3 +132,33 @@
 @media (prefers-reduced-motion:reduce){
   #app > .mobile-tab-active{animation:none!important}
 }
+
+
+/* Ajustes finais do cabeçalho e da chamada de ajuda — somente mobile. */
+@media(max-width:620px){
+  #site-header .desktop-version{
+    font-size:0!important;
+    text-transform:none!important;
+  }
+  #site-header .desktop-version a{
+    display:none!important;
+  }
+  #site-header .desktop-version::after{
+    content:"VERSÃO MOBILE (BETA)"!important;
+    display:block!important;
+    font:650 9px/1 Figtree,sans-serif!important;
+    letter-spacing:.045em!important;
+    white-space:nowrap!important;
+  }
+  #app .hero .actions .btn.secondary{
+    background:var(--blue,#a9bad2)!important;
+    color:#101914!important;
+    border:1px solid var(--blue,#a9bad2)!important;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.18)!important;
+  }
+  #app .hero .actions .btn.secondary:hover,
+  #app .hero .actions .btn.secondary:focus-visible{
+    background:color-mix(in srgb,var(--blue,#a9bad2) 84%,white)!important;
+    border-color:color-mix(in srgb,var(--blue,#a9bad2) 84%,white)!important;
+  }
+}
