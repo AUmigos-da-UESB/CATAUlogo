@@ -225,3 +225,72 @@
   #site-header .mobile-admin-entry{display:none!important}
 }
 
+/* Correção de hierarquia do cabeçalho e CTA — mobile. */
+@media(max-width:620px){
+  #site-header .site-header-inner{
+    display:flex!important;
+    flex-wrap:nowrap!important;
+    align-items:center!important;
+    gap:8px!important;
+  }
+  #site-header .logo{flex:1 1 auto!important;min-width:0!important}
+  #site-header .mobile-admin-entry,
+  body.isadm #site-header .mobile-admin-entry,
+  #site-header #fadm{
+    order:2!important;
+    display:inline-flex!important;
+    visibility:visible!important;
+    opacity:1!important;
+    flex:0 0 34px!important;
+    width:34px!important;
+    min-width:34px!important;
+    height:34px!important;
+    min-height:34px!important;
+    padding:0!important;
+    margin:0!important;
+    align-items:center!important;
+    justify-content:center!important;
+    border:1px solid rgba(169,186,210,.32)!important;
+    border-radius:999px!important;
+    background:rgba(169,186,210,.12)!important;
+    color:var(--blue,#a9bad2)!important;
+    box-shadow:none!important;
+    font-size:0!important;
+    line-height:0!important;
+    z-index:102!important;
+  }
+  #site-header .mobile-admin-entry svg{
+    display:block!important;
+    width:17px!important;
+    height:17px!important;
+    fill:none!important;
+    stroke:currentColor!important;
+    stroke-width:1.8!important;
+    stroke-linecap:round!important;
+    stroke-linejoin:round!important;
+  }
+  #site-header .desktop-version{
+    order:3!important;
+    margin-left:0!important;
+    flex:0 0 auto!important;
+  }
+  /* Sobrescreve o estilo genérico do botão secundário somente no CTA solicitado. */
+  #app > .hero .actions > a.btn.secondary[href="#ajudar"],
+  #app > .hero .actions > a[href="#ajudar"]{
+    background:var(--blue,#a9bad2)!important;
+    background-color:var(--blue,#a9bad2)!important;
+    color:#101914!important;
+    -webkit-text-fill-color:#101914!important;
+    border:1px solid var(--blue,#a9bad2)!important;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.18)!important;
+  }
+  #app > .hero .actions > a.btn.secondary[href="#ajudar"]:hover,
+  #app > .hero .actions > a.btn.secondary[href="#ajudar"]:focus-visible{
+    background:color-mix(in srgb,var(--blue,#a9bad2) 84%,white)!important;
+    background-color:color-mix(in srgb,var(--blue,#a9bad2) 84%,white)!important;
+  }
+}
+@media(min-width:621px){
+  #site-header .mobile-admin-entry{display:none!important}
+}
+
