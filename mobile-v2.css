@@ -1,4 +1,5 @@
 /* CATAUlogo — interface mobile independente. Este arquivo é carregado apenas em /mobile/. */
+.mobile-bottom-nav{display:none}
 @media (max-width:620px){
  :root{--mobile-nav-height:66px}
  html{scroll-padding-top:76px;scroll-padding-bottom:calc(var(--mobile-nav-height) + env(safe-area-inset-bottom,0px))}
