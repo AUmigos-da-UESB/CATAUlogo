@@ -789,3 +789,178 @@
     margin:0!important;
   }
 }
+
+
+/* Correção definitiva dos ícones, dimensões e animação da busca — mobile. */
+@media (max-width:620px){
+  /* Marcador de espécie: mantém apenas o desenho vetorial; texto acessível via title. */
+  #app #catalogo .card .ph .card-species-icon,
+  #app #catalogo .card .ph .card-species-icon .sp{
+    box-sizing:border-box!important;
+    position:relative!important;
+    display:block!important;
+    width:26px!important;
+    min-width:26px!important;
+    max-width:26px!important;
+    height:26px!important;
+    min-height:26px!important;
+    max-height:26px!important;
+    padding:0!important;
+    margin:0!important;
+    overflow:hidden!important;
+    border-radius:50%!important;
+    font-size:0!important;
+    line-height:0!important;
+    color:transparent!important;
+    text-indent:-9999px!important;
+    white-space:nowrap!important;
+  }
+  #app #catalogo .card .ph .card-species-icon .sp svg{
+    position:absolute!important;
+    inset:0!important;
+    display:block!important;
+    width:15px!important;
+    height:15px!important;
+    margin:auto!important;
+    color:var(--blue,#a9bad2)!important;
+    stroke:currentColor!important;
+    fill:none!important;
+    stroke-width:1.7!important;
+    pointer-events:none!important;
+  }
+
+  /* Botões administrativos: tamanho compacto forçado no próprio botão. */
+  #app #catalogo .card .ph .card-actions{
+    display:flex!important;
+    align-items:center!important;
+    gap:4px!important;
+    top:7px!important;
+    right:7px!important;
+  }
+  #app #catalogo .card .ph .card-actions button.ex,
+  #app #catalogo .card .ph .card-actions button.dx{
+    box-sizing:border-box!important;
+    display:grid!important;
+    place-items:center!important;
+    flex:0 0 25px!important;
+    width:25px!important;
+    min-width:25px!important;
+    max-width:25px!important;
+    height:25px!important;
+    min-height:25px!important;
+    max-height:25px!important;
+    padding:0!important;
+    margin:0!important;
+    border-width:1px!important;
+    border-radius:50%!important;
+    line-height:1!important;
+  }
+  #app #catalogo .card .ph .card-actions button.ex svg,
+  #app #catalogo .card .ph .card-actions button.dx svg{
+    display:block!important;
+    width:12px!important;
+    min-width:12px!important;
+    height:12px!important;
+    min-height:12px!important;
+    margin:0!important;
+  }
+
+  /* Busca em grid para animar o recolhimento sem salto de layout. */
+  #app #catalogo .catalog-head{
+    display:grid!important;
+    grid-template-columns:minmax(0,1fr)!important;
+    grid-template-rows:auto auto!important;
+    align-items:center!important;
+    gap:10px!important;
+    transition:grid-template-columns .32s ease, gap .32s ease!important;
+  }
+  #app #catalogo .catalog-head>div{
+    grid-column:1!important;
+    grid-row:1!important;
+    min-width:0!important;
+  }
+  #app #catalogo .catalog-head .catalog-help{
+    grid-column:1!important;
+    grid-row:2!important;
+    box-sizing:border-box!important;
+    width:100%!important;
+    min-width:0!important;
+    min-height:48px!important;
+    margin:0!important;
+    display:flex!important;
+    align-items:center!important;
+    justify-content:flex-start!important;
+    gap:9px!important;
+    overflow:hidden!important;
+    transition:width .32s ease,min-width .32s ease,height .32s ease,min-height .32s ease,padding .32s ease,border-radius .32s ease,background-color .25s ease!important;
+  }
+  #app #catalogo .catalog-head .catalog-help-copy{
+    display:flex!important;
+    flex-direction:column!important;
+    min-width:0!important;
+    max-height:80px!important;
+    opacity:1!important;
+    transform:translateY(0)!important;
+    overflow:hidden!important;
+    transition:opacity .22s ease,transform .32s ease,max-height .32s ease!important;
+  }
+  #app #catalogo .catalog-head .catalog-prompt-symbol{
+    flex:0 0 22px!important;
+    width:22px!important;
+    height:22px!important;
+    display:grid!important;
+    place-items:center!important;
+    font-size:0!important;
+    line-height:1!important;
+    color:var(--blue,#a9bad2)!important;
+    transition:transform .32s ease!important;
+  }
+  #app #catalogo .catalog-head .catalog-prompt-symbol svg{
+    display:block!important;
+    width:19px!important;
+    height:19px!important;
+    fill:none!important;
+    stroke:currentColor!important;
+    stroke-width:1.65!important;
+    stroke-linecap:round!important;
+    stroke-linejoin:round!important;
+  }
+  #app #catalogo .catalog-head:has(.catalog-help.is-collapsed){
+    grid-template-columns:minmax(0,1fr) 40px!important;
+    grid-template-rows:42px!important;
+    gap:0 8px!important;
+  }
+  #app #catalogo .catalog-head:has(.catalog-help.is-collapsed)>div{
+    grid-column:1!important;
+    grid-row:1!important;
+  }
+  #app #catalogo .catalog-head .catalog-help.is-collapsed{
+    grid-column:2!important;
+    grid-row:1!important;
+    justify-self:end!important;
+    align-self:center!important;
+    flex:0 0 40px!important;
+    width:40px!important;
+    min-width:40px!important;
+    max-width:40px!important;
+    height:40px!important;
+    min-height:40px!important;
+    max-height:40px!important;
+    padding:0!important;
+    margin:0!important;
+    display:grid!important;
+    place-items:center!important;
+    border-radius:50%!important;
+  }
+  #app #catalogo .catalog-head .catalog-help.is-collapsed .catalog-help-copy{
+    max-height:0!important;
+    opacity:0!important;
+    transform:translateY(-5px)!important;
+    pointer-events:none!important;
+  }
+  #app #catalogo .catalog-head .catalog-help.is-collapsed .catalog-prompt-symbol{
+    width:22px!important;
+    height:22px!important;
+    flex-basis:22px!important;
+  }
+}
