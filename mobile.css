@@ -642,3 +642,58 @@
     flex:0 0 15px!important;
   }
 }
+
+
+/* Alinhamento rigoroso dos três controles no topo da foto — 02/12/2026. */
+@media (max-width:620px){
+  #app #catalogo #grid .card .ph .card-species-icon{
+    position:absolute!important;
+    top:8px!important;left:8px!important;right:auto!important;
+    display:flex!important;align-items:center!important;justify-content:center!important;
+    box-sizing:border-box!important;
+    width:30px!important;min-width:30px!important;max-width:30px!important;
+    height:30px!important;min-height:30px!important;max-height:30px!important;
+    margin:0!important;padding:0!important;gap:0!important;
+    border-radius:50%!important;line-height:0!important;
+  }
+  #app #catalogo #grid .card .ph .card-species-icon .sp{
+    position:static!important;inset:auto!important;float:none!important;
+    display:grid!important;place-items:center!important;
+    box-sizing:border-box!important;
+    width:30px!important;height:30px!important;min-height:30px!important;
+    margin:0!important;padding:0!important;border:0!important;
+    border-radius:50%!important;gap:0!important;
+    font-size:0!important;line-height:0!important;
+    transform:none!important;
+  }
+  #app #catalogo #grid .card .ph .card-species-icon .sp svg{
+    position:static!important;inset:auto!important;display:block!important;
+    box-sizing:border-box!important;
+    width:19px!important;height:19px!important;
+    min-width:19px!important;min-height:19px!important;
+    margin:0!important;padding:0!important;flex:none!important;
+    transform:none!important;
+  }
+  #app #catalogo #grid .card .ph .card-actions{
+    position:absolute!important;
+    top:8px!important;right:8px!important;left:auto!important;
+    display:flex!important;flex-direction:row!important;
+    align-items:center!important;justify-content:center!important;
+    gap:5px!important;margin:0!important;padding:0!important;
+    height:30px!important;min-height:30px!important;
+  }
+  #app #catalogo #grid .card .ph .card-actions button{
+    position:static!important;display:flex!important;
+    flex:0 0 30px!important;align-items:center!important;justify-content:center!important;
+    box-sizing:border-box!important;
+    width:30px!important;min-width:30px!important;max-width:30px!important;
+    height:30px!important;min-height:30px!important;max-height:30px!important;
+    margin:0!important;padding:0!important;line-height:0!important;
+    transform:none!important;
+  }
+  #app #catalogo #grid .card .ph .card-actions button svg{
+    position:static!important;display:block!important;
+    width:16px!important;height:16px!important;flex:0 0 16px!important;
+    margin:0!important;padding:0!important;transform:none!important;
+  }
+}
