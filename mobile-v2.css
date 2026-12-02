@@ -548,3 +548,56 @@
     text-align:right!important;
   }
 }
+
+
+/* Ajustes finais solicitados: créditos fotográficos e ocultação dos comandos nos cards.
+   Regras limitadas à interface mobile. */
+@media (max-width:620px){
+  /* Crédito do destaque: bloco compacto encostado à margem direita da fotografia. */
+  #app > .hero .photo-caption{
+    grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;
+    align-items:start!important;
+  }
+  #app > .hero .photo-credit{
+    grid-column:2!important;
+    justify-self:end!important;
+    align-items:flex-end!important;
+    width:auto!important;
+    max-width:100%!important;
+    margin-left:auto!important;
+    text-align:right!important;
+  }
+  #app > .hero .photo-credit > span,
+  #app > .hero .photo-credit > strong{
+    display:block!important;
+    width:auto!important;
+    max-width:100%!important;
+    align-self:flex-end!important;
+    text-align:right!important;
+    white-space:normal!important;
+  }
+  #app > .hero .photo-credit > span:first-child{
+    letter-spacing:.08em!important;
+  }
+  #app > .hero .photo-credit > strong{
+    line-height:1.35!important;
+    overflow-wrap:break-word!important;
+    word-break:normal!important;
+  }
+  #app > .hero .photo-credit #photo-credit-year{
+    margin-top:2px!important;
+  }
+
+  /* Ao ocultar os controles, esconder também editar/apagar dos cards e fichas. */
+  body.mobile-admin-controls-hidden #app .card .ph .ex,
+  body.mobile-admin-controls-hidden #app .card .ph .dx,
+  body.mobile-admin-controls-hidden #app .animal-profile .fic-actions .exf,
+  body.mobile-admin-controls-hidden #app .animal-profile .fic-actions .dxf,
+  body.mobile-admin-controls-hidden #app .vc .vx,
+  body.mobile-admin-controls-hidden #app #bedit,
+  body.mobile-admin-controls-hidden #app #vadd{
+    display:none!important;
+    visibility:hidden!important;
+    pointer-events:none!important;
+  }
+}
