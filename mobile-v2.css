@@ -427,3 +427,22 @@
     word-break:normal!important;
   }
 }
+
+/* Destaque fotográfico quadrado na versão mobile. */
+@media(max-width:620px){
+  #app .hero-visual .hero-photo-frame{
+    width:100%!important;
+    height:auto!important;
+    aspect-ratio:1/1!important;
+    max-height:none!important;
+    min-height:0!important;
+  }
+  #app .hero-visual .hero-photo-frame>img,
+  #app .hero-visual .hero-photo-frame>svg,
+  #app .hero-visual .hero-photo-frame .photo-shade{
+    width:100%!important;
+    height:100%!important;
+    aspect-ratio:1/1!important;
+    object-fit:cover!important;
+  }
+}
