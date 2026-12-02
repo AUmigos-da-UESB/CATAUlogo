@@ -235,7 +235,7 @@ function assetUrl(src){
  if(!src)return "";
  const u=String(src);
  if(/^https?:\/\//i.test(u)||u.startsWith("data:")||u.startsWith("blob:"))return u;
- try{return new URL(u.replace(/^\.\//,""),location.href).href}catch(e){return u}
+ try{return new URL(u.replace(/^\.\//,""),document.baseURI).href}catch(e){return u}
 }
 function et(key,value){return `<span class="site-editable" data-site-edit="${key}">${rh(value)}</span>`}
 function home(){
