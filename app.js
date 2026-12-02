@@ -548,17 +548,18 @@ document.getElementById("backFields").addEventListener("input",e=>{const row=e.t
 document.getElementById("backFields").addEventListener("click",async e=>{const row=e.target.closest(".back-row");if(!row)return;const i=Number(row.dataset.i);const btn=e.target.closest(".back-remove,.back-crop,.back-rotate");if(!btn)return;if(btn.classList.contains("back-remove")){SITE.backstage.splice(i,1);renderBackEditor();return}const src=SITE.backstage[i]?.src;if(!src)return;try{const u=PREV[src]||src;const img=await new Promise((resolve,reject)=>{const im=new Image;im.onload=()=>resolve(im);im.onerror=reject;im.src=u});if(btn.classList.contains("back-crop")){const final=await cropBackImage(img,"Escolha a área da foto que será usada no bastidor.");if(!final)return;SITE.backstage[i].src=final;PREV[final]=final}else{const c=document.createElement("canvas");c.width=img.naturalHeight;c.height=img.naturalWidth;const x=c.getContext("2d");x.translate(c.width/2,c.height/2);x.rotate(Math.PI/2);x.drawImage(img,-img.naturalWidth/2,-img.naturalHeight/2);const blob=await new Promise(resolve=>c.toBlob(resolve,"image/jpeg",.84));const final=await redimBlob(blob);SITE.backstage[i].src=final;PREV[final]=final}renderBackEditor()}catch(err){alert("Não foi possível editar esta foto.")}});
 document.getElementById("bsave").onclick=async()=>{const btn=document.getElementById("bsave");if(!admin)return;btn.disabled=true;btn.textContent="Salvando…";try{await salvar(s=>{s.site={...s.site,backstage:JSON.parse(JSON.stringify((SITE.backstage||[]).filter(b=>b&&b.src)))}},"Atualiza bastidores do documentário");document.getElementById("bdlg").close();home()}catch(err){erro(err)}finally{btn.disabled=false;btn.textContent="Salvar bastidores"}};
 function sairAdmin(){admin=false;editOrder=false;document.body.classList.remove("order-editing");document.body.classList.remove("isadm","mobile-admin-controls-hidden");const toggle=document.getElementById("mobile-admin-controls-toggle");if(toggle){toggle.setAttribute("aria-pressed","false");toggle.setAttribute("aria-label","Ocultar controles administrativos");toggle.setAttribute("title","Ocultar controles administrativos")}const a=document.getElementById("fadd"),b=document.getElementById("fadm"),bg=document.getElementById("fbgedit"),t=document.getElementById("ftext"),out=document.getElementById("flogout");if(a)a.style.display="none";if(b)b.style.display="inline-flex";if(bg)bg.style.display="none";if(t)t.style.display="none";if(out)out.style.display="none";try{localStorage.removeItem("auu_token")}catch(err){}TOKEN="";try{rota2()}catch(err){console.error(err)}}
-document.addEventListener("click",async e=>{
- const controlsToggle=e.target.closest("#mobile-admin-controls-toggle");
- if(controlsToggle){
-  if(!admin)return;
+const mobileAdminControlsToggle=document.getElementById("mobile-admin-controls-toggle");
+if(mobileAdminControlsToggle){
+ mobileAdminControlsToggle.addEventListener("click",()=>{
+  if(!document.body.classList.contains("isadm"))return;
   const hidden=document.body.classList.toggle("mobile-admin-controls-hidden");
-  controlsToggle.setAttribute("aria-pressed",String(hidden));
+  mobileAdminControlsToggle.setAttribute("aria-pressed",String(hidden));
   const label=hidden?"Exibir controles administrativos":"Ocultar controles administrativos";
-  controlsToggle.setAttribute("aria-label",label);
-  controlsToggle.setAttribute("title",label);
-  return;
- }
+  mobileAdminControlsToggle.setAttribute("aria-label",label);
+  mobileAdminControlsToggle.setAttribute("title",label);
+ });
+}
+document.addEventListener("click",async e=>{
  if(e.target.closest("#fadd")){if(admin)abrirForm();return}
  if(e.target.closest("#flogout")){if(admin)sairAdmin();return}
  if(!e.target.closest("#fadm"))return;
