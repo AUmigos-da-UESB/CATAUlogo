@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<base href="../">
+<title>CATAUlogo</title>
+<style>body.app-loading{visibility:hidden}</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="styles.css?v=animal-profile-wide-default-20261113">
+<link rel="stylesheet" href="inline-text-tools.css?v=muted-documentary-blue-20261030">
+<link rel="stylesheet" href="reference-menus.css?v=remove-extra-body-layer-20261029">
+<link rel="stylesheet" href="interface-reference.css?v=background-layer-fix-20261029">
+<link rel="stylesheet" href="hero-interface.css?v=coming-secondary-color-20261103">
+<link rel="stylesheet" href="fixes.css?v=header-grid-arrow-fix-20261122">
+<link rel="stylesheet" href="mobile.css?v=card-status-row-left-20261125">
+<link rel="stylesheet" href="mobile-v2.css?v=mobile-independent-layout-20261201">
+</head>
+<body class="app-loading">
+<header id="site-header">
+ <div class="site-header-inner">
+  <a class="logo" href="#inicio" aria-label="CATAUlogo, página inicial"><img src="cataulogo-logo.svg" alt="CATAUlogo"></a>
+  <button class="site-menu-toggle" id="site-menu-toggle" type="button" aria-expanded="false" aria-controls="site-primary-nav" aria-label="Abrir menu">
+   <span></span><span></span><span></span>
+  </button>
+  <nav id="site-primary-nav" class="site-primary-nav" aria-label="Navegação principal">
+   <a href="#inicio" aria-current="page">Início</a>
+   <a href="#catalogo">CATAUlogo</a>
+   <a href="#sobre">Como ajudar</a>
+   <a href="#voluntarios">Voluntários</a>
+   <a href="#vem-ai" id="nav-about">Sobre nós</a>
+   <a href="#documentario">Documentário</a>
+  </nav>
+  <span class="desktop-version" aria-label="Versão mobile">Versão mobile</span>
+ </div>
+</header>
+
+<div class="fab" id="fab"><button class="btn ghost fab-icon-btn fab-logout gradient-flow" id="flogout" style="display:none" title="Sair do admin" aria-label="Sair do admin"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 17l5-5-5-5M15 12H3"/><path d="M12 3h6a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-6"/></svg></button><button class="btn ghost fab-icon-btn pencil-btn gradient-flow" id="ftext" style="display:none" title="Editar textos" aria-label="Editar textos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4zM13.5 6.5l4 4"/></svg></button><button class="btn ghost fab-icon-btn gradient-flow" id="fbgedit" style="display:none" title="Editar cores" aria-label="Editar cores"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v16H4z"/><path d="M4 15l4-4 4 4 3-3 5 5"/><circle cx="9" cy="8" r="1.5"/></svg></button><button class="btn gradient-flow" id="fadd" style="display:none">+ Adicionar animal</button><button class="btn ghost" id="fadm" style="background:var(--card)">Admin</button></div>
+
+<dialog id="tdlg"><h2 style="font-size:28px;margin-bottom:6px">Editar textos</h2><p style="margin:0 0 18px;color:var(--mut);font-size:14px">Altere títulos, chamadas e textos do CATAUlogo. As mudanças são salvas no GitHub junto com o data.json.</p><form id="tfrm"><div class="dialog-scroll full" id="textFields"></div><div class="full" style="display:flex;gap:10px;justify-content:flex-end;margin-top:4px"><button type="button" class="btn ghost" id="tcancel">Cancelar</button><button class="btn" id="tsave">Salvar textos</button></div></form></dialog>
+<dialog id="bdlg"><h2 style="font-size:28px;margin-bottom:6px">Bastidores do documentário</h2><p style="margin:0 0 18px;color:var(--mut);font-size:14px">Adicione fotos dos bastidores. Você pode trocar, remover e adicionar quantas quiser.</p><div id="backFields" class="back-editor"></div><div style="display:flex;gap:10px;justify-content:space-between;align-items:center;margin-top:14px"><button type="button" class="btn ghost" id="badd">+ Adicionar foto</button><div style="display:flex;gap:10px"><button type="button" class="btn ghost" id="bcancel">Cancelar</button><button type="button" class="btn" id="bsave">Salvar bastidores</button></div></div></dialog>
+<dialog id="vdlg"><h2 id="vtitle" style="font-size:28px;margin-bottom:16px">Adicionar voluntário</h2><form id="vfrm" method="dialog"><label class="full">Nome<input name="nome" required></label>
+<label class="full">Apelido ou identificação curta <input name="apelido" maxlength="48" placeholder="Ex.: A mais amada, Celebridade do campus"></label><label class="full">Como contribui<input name="papel" placeholder="ex.: alimentação, vacinação, fotos"></label><div class="full" id="vphoto-preview"></div><label class="full">Foto do voluntário<input id="vphoto-file" type="file" accept="image/*"></label><div class="full vphoto-actions"><button type="button" class="btn ghost" id="vphoto-crop">✂ Cortar foto</button><button type="button" class="btn ghost" id="vphoto-rotate">↻ Girar foto</button><button type="button" class="btn ghost" id="vphoto-remove">Remover foto</button></div><div class="full" style="display:flex;gap:10px;justify-content:flex-end"><button type="button" class="btn ghost" id="vcancel">Cancelar</button><button class="btn">Salvar voluntário</button></div></form></dialog>
+<dialog id="bgdlg" class="appearance-dialog">
+  <iframe id="appearanceEditorFrame" src="editar-aparencia.html" title="Editar aparência" loading="eager"></iframe>
+  <div class="appearance-bridge" aria-hidden="true">
+    <input type="color" id="bgblue" value="#34495c"><input type="color" id="bgpink" value="#633b30">
+    <input type="color" id="bgPrimary" value="#a9bad2"><input type="color" id="bgSecondary" value="#f08a45">
+    <input type="color" id="bgAboutStart" value="#1c2922"><input type="color" id="bgAboutEnd" value="#222b38">
+    <input type="range" id="bgscale" min="90" max="380" value="140"><input type="range" id="bgMotionSpeed" min="8" max="120" value="36">
+    <input type="checkbox" id="bgMotionEnabled" checked><select id="bgPreset"><option value="custom">Personalizada</option></select>
+    <div id="bgPresetGallery"></div><button id="bgAddPalette" type="button"></button><button id="toggleBgPalette" type="button"></button>
+    <div id="pick-bgblue"></div><div id="pick-bgpink"></div><div id="pick-bgPrimary"></div><div id="pick-bgSecondary"></div><div id="pick-bgAboutStart"></div><div id="pick-bgAboutEnd"></div>
+    <div id="bgpreview"></div><div id="bggradpreview"></div><div id="bgaccentpreview"></div><span id="bgMotionSpeedValue"></span><span id="bgscaleValue"></span>
+    <button id="bgcancel" type="button"></button><button id="bgsave" type="button"></button>
+  </div>
+</dialog><dialog id="cdlg"><h2 style="font-size:24px;margin-bottom:6px">Cortar foto</h2><p id="cinfo" style="margin:0 0 12px;color:var(--mut);font-size:14px"></p><canvas id="cv" width="320" height="352" style="width:100%;max-width:320px;border-radius:16px;touch-action:none;background:#000;display:block;margin:0 auto"></canvas><label style="margin-top:12px">Zoom<input id="czoom" type="range" min="1" max="3" step="0.01" value="1"></label><div style="display:flex;gap:10px;justify-content:flex-end;margin-top:14px"><button type="button" class="btn ghost" id="crotate">↻ Girar</button><button type="button" class="btn ghost" id="ccancel">Cancelar</button><button type="button" class="btn" id="cok">Usar esta parte</button></div></dialog>
+<main id="app"></main>
+
+<dialog id="dlg"><h2 id="dtitle" style="font-size:28px;margin-bottom:16px">Adicionar animal</h2><div class="dialog-scroll"><form id="frm" method="dialog">
+<div class="form-left">
+<label class="full">Nome<input name="nome" required></label>
+<label class="full">Apelido ou frase<input name="apelido" maxlength="60" placeholder="Ex.: A mais amada, Celebridade do campus"></label>
+<div class="form-pair full"><label>Espécie<select name="esp"><option>Cachorro</option><option>Gato</option></select></label><label>Sexo<select name="sexo"><option>Macho</option><option>Fêmea</option></select></label></div>
+<div class="form-pair full"><label>Idade aproximada<input name="idade" placeholder="ex.: cerca de 2 anos" required></label><label>Status<select name="status"><option>Comunitário</option><option>Disponível para adoção</option><option>Adotado</option></select></label></div>
+<div class="form-pair full"><label><span class="location-label-row"><span>Localização</span><span class="location-tools"><button type="button" class="btn ghost" id="newloc" title="Novo local" aria-label="Novo local">+</button><button type="button" class="btn ghost" id="delloc" title="Remover local" aria-label="Remover local">−</button></span></span><select name="mod"></select></label><label>Onde costuma ficar<input name="local" placeholder="Ex.: perto da cantina"></label></div>
+<label class="history-field">História<textarea name="hist" rows="3"></textarea></label>
+</div>
+<div class="form-right">
+<div class="picker-field"><div style="display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap"><span class="picker-label">Personalidade</span><div class="picker-tools"><button type="button" class="btn ghost" id="addPersOpt" title="Adicionar personalidade" aria-label="Adicionar personalidade">+</button><button type="button" class="btn ghost" id="delPersOpt" title="Remover personalidade" aria-label="Remover personalidade">−</button></div></div><div class="picker" id="persPicker"></div><input type="hidden" name="pers"></div>
+<div class="picker-field"><div style="display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap"><span class="picker-label">Características</span><div class="picker-tools"><button type="button" class="btn ghost" id="addCarOpt" title="Adicionar característica" aria-label="Adicionar característica">+</button><button type="button" class="btn ghost" id="delCarOpt" title="Remover característica" aria-label="Remover característica">−</button></div></div><div class="picker" id="carPicker"></div><input type="hidden" name="car"></div>
+</div>
+<div class="full" style="font-size:13px;color:var(--mut)">Tamanho recomendado: 1000 × 1100 px. Até 6 fotos. Informe o nome de quem fotografou para os créditos. Formatos aceitos: JPG, PNG, WebP e RAW.</div><div class="full" id="slots" style="display:grid;gap:8px"></div><div class="full"><button type="button" class="btn ghost" id="addslot" style="padding:8px 16px;font-size:14px">+ Adicionar outra foto</button></div>
+<div class="full" style="display:flex;gap:10px;justify-content:flex-end"><button type="button" class="btn ghost" id="cancel">Cancelar</button><button class="btn" id="save">Salvar animal</button></div></form></div></dialog>
+<script src="app.js?v=card-status-row-left-20261125" defer></script>
+<script src="fixes.js?v=20261008c" defer></script>
+<script src="sync.js?v=20261008c" defer></script>
+<script src="inline-text-tools.js?v=20261008c" defer></script>
+<script src="hero-interface.js?v=six-section-nav-20261103" defer></script>
+<nav class="mobile-bottom-nav" aria-label="Navegação mobile">
+ <a href="#inicio" data-mobile-nav="inicio" aria-current="page"><span class="mobile-nav-icon" aria-hidden="true">⌂</span><span>Início</span></a>
+ <a href="#catalogo" data-mobile-nav="catalogo"><span class="mobile-nav-icon" aria-hidden="true">▦</span><span>Catálogo</span></a>
+ <a href="#voluntarios" data-mobile-nav="voluntarios"><span class="mobile-nav-icon" aria-hidden="true">♡</span><span>Voluntários</span></a>
+ <a href="#documentario" data-mobile-nav="documentario"><span class="mobile-nav-icon" aria-hidden="true">▣</span><span>Bastidores</span></a>
+ <a href="#sobre" data-mobile-nav="sobre"><span class="mobile-nav-icon" aria-hidden="true">i</span><span>Sobre</span></a>
+</nav>
+<script src="mobile-nav.js?v=mobile-independent-layout-20261201" defer></script>
+</body>
+</html>
