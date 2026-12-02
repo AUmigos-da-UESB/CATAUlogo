@@ -43,6 +43,19 @@
    if(target)target.scrollIntoView({behavior:"smooth",block:"start"});
   }
  }
+
+ // Controle administrativo mobile: delegação no documento para não depender
+ // da inicialização de outros módulos do aplicativo.
+ document.addEventListener("click",function(e){
+  const toggle=e.target.closest("#mobile-admin-controls-toggle");
+  if(!toggle)return;
+  if(!document.body.classList.contains("isadm"))return;
+  const hidden=document.body.classList.toggle("mobile-admin-controls-hidden");
+  toggle.setAttribute("aria-pressed",String(hidden));
+  const label=hidden?"Exibir controles administrativos":"Ocultar controles administrativos";
+  toggle.setAttribute("aria-label",label);
+  toggle.setAttribute("title",label);
+ },true);
  function refresh(){
   const hash=location.hash.replace(/^#\/?/,"").split("/")[0];
   const fromHash=hashToTab[hash];
