@@ -1070,3 +1070,27 @@ body.bg-motion-off { animation: none !important; }
   }
   .animal-profile .gal .main{max-height:56vh!important}
 }
+
+
+/* Correções de composição dos cartões e movimento contínuo do padrão. */
+.card{display:flex;flex-direction:column}
+.card>.ph{flex:0 0 auto}
+.card>.bd{flex:1 0 auto;min-width:0}
+#fab #fmobilepreview{display:none;align-items:center;justify-content:center}
+#fab #fmobilepreview svg{display:block;width:23px;height:23px;flex:0 0 23px}
+@keyframes catau-pattern-seamless-drift{
+  from{background-position:0 0}
+  to{background-position:var(--catau-pattern-drift,280px 0px)}
+}
+#site-background-layer{
+  position:fixed;inset:0;z-index:-1;pointer-events:none;
+  background-repeat:repeat;will-change:background-position;
+}
+#site-background-layer.bg-motion-on{
+  animation:catau-pattern-seamless-drift var(--bg-motion-duration,36s) linear infinite;
+}
+#site-background-layer.bg-motion-off{animation:none!important}
+body.bg-motion-on,body.bg-motion-off{animation:none!important}
+@media(prefers-reduced-motion:reduce){
+  #site-background-layer{animation:none!important}
+}
