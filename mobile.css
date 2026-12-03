@@ -726,3 +726,14 @@
     align-items:center!important;justify-content:center!important;
   }
 }
+
+
+@media(max-width:620px){
+ #app #catalogo #grid .card{height:auto!important;min-height:0!important;align-self:stretch!important;overflow:hidden!important}
+ #app #catalogo #grid .card .bd{
+  height:auto!important;min-height:0!important;max-height:none!important;
+  overflow:visible!important;align-content:start!important;
+  grid-auto-rows:min-content!important;box-sizing:border-box!important;
+ }
+ #app #catalogo #grid .card .bd>*{min-width:0!important;max-width:100%!important;overflow-wrap:anywhere!important}
+}
