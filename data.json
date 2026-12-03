@@ -69,6 +69,7 @@
    "esp": "Cachorro",
    "mod": "Módulo I e IV",
    "nome": "Bob Jr.",
+   "apelido": "Celebridade do campus",
    "sexo": "Macho",
    "idade": "Indefinida",
    "status": "Comunitário",
@@ -102,14 +103,13 @@
     "Olhos castanhos"
    ],
    "foto": [
-    "fotos/a1790804622019-muomu3120.jpg",
+    "fotos/a1790804622019-mx7zhvd7-0.jpg",
     "fotos/a1790804622019-muzgni1v-1.jpg"
    ],
    "fotoCred": [
     "Gabriel Braga, @photos.gsb",
     "Luna Moura, @dillua.r"
-   ],
-   "apelido": "Celebridade do campus"
+   ]
   },
   {
    "id": "a1790803645938",
@@ -118,7 +118,7 @@
    "nome": "Tom",
    "apelido": "Stitch",
    "sexo": "Macho",
-   "idade": "Cerca de 2 anos",
+   "idade": "Cerca de 2 anos e 1 mês",
    "status": "Disponível para adoção",
    "ano": [
     2026,
