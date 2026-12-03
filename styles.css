@@ -1358,7 +1358,7 @@ main#app .about .help .help-email-row a{
 }
 
 
-/* Seção Sobre — tipografia compartilhada com o título de Voluntários. */
+/* Seção Sobre — aumenta somente o título superior, preservando Voluntários. */
 @media (min-width:821px){
   #app section#sobre > .wrap.section-content{
     display:grid!important;
@@ -1366,16 +1366,12 @@ main#app .about .help .help-email-row a{
     align-items:start!important;
   }
 
-  #app section#sobre .section-content > div:first-child > h2,
-  #app section#voluntarios .vhead h2{
+  #app section#sobre .section-content > div:first-child > h2{
     font-family:"Bricolage Grotesque",Figtree,system-ui,sans-serif!important;
-    font-size:clamp(26px,3.2vw,36px)!important;
+    font-size:clamp(30px,3.8vw,42px)!important;
     font-weight:700!important;
     line-height:1.08!important;
     letter-spacing:-.02em!important;
-  }
-
-  #app section#sobre .section-content > div:first-child > h2{
     white-space:nowrap!important;
     margin:0 0 .67em!important;
   }
@@ -1387,7 +1383,7 @@ main#app .about .help .help-email-row a{
   #app section#sobre > .wrap.section-content > .help#ajudar{
     position:static!important;
     top:auto!important;
-    margin-top:calc(clamp(26px,3.2vw,36px) * 1.08 + 16px)!important;
+    margin-top:calc(clamp(30px,3.8vw,42px) * 1.08 + 16px)!important;
     padding-top:0!important;
     transform:none!important;
     align-self:start!important;
