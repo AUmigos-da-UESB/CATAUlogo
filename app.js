@@ -299,7 +299,7 @@ function home(){
   <article class="about-left-card"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".7"/></svg><div><b style="color:#f4f5f2!important">${et("leftAmigoInstagramTitle",SITE.leftAmigoInstagramTitle)}</b><span>${et("leftAmigoInstagramText",SITE.leftAmigoInstagramText)}</span><a href="${esc(SITE.leftAmigoInstagramUrl)}" target="_blank" rel="noopener">Instagram do AmigoPet ↗</a></div></article>
  </div>
 </div>
-<div class="help" id="ajudar" style="margin-top:166px">
+<div class="help" id="ajudar">
  <div><svg viewBox="0 0 24 24"><path d="M12 21s-8-5-8-11a4.5 4.5 0 018-2.5A4.5 4.5 0 0120 10c0 6-8 11-8 11z"/></svg><p style="margin:0"><b style="color:#f4f5f2!important">${et("help1Title",SITE.help1Title)}</b><span>${et("help1Text",SITE.help1Text)}</span></p></div>
  <div><svg viewBox="0 0 24 24"><path d="M4 8h16v12H4zM9 8V5h6v3"/></svg><p style="margin:0"><b style="color:#f4f5f2!important">${et("help2Title",SITE.help2Title)}</b><span>${et("help2Text",SITE.help2Text)}</span></p></div>
  <div><svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-4 3-6 6-6s6 2 6 6M17 11a3 3 0 100-6M21 18c0-2-1-4-3-5"/></svg><p style="margin:0"><b style="color:#f4f5f2!important">${et("help3Title",SITE.help3Title)}</b><span>${et("help3Text",SITE.help3Text)}</span></p></div>
