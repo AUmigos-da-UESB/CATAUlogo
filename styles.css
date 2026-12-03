@@ -1358,22 +1358,32 @@ main#app .about .help .help-email-row a{
 }
 
 
-/* Seção Sobre — título no mesmo padrão de Voluntários e colunas alinhadas. */
+/* Seção Sobre — tipografia compartilhada com o título de Voluntários. */
 @media (min-width:821px){
   #app section#sobre > .wrap.section-content{
     display:grid!important;
     grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;
     align-items:start!important;
   }
-  #app section#sobre .section-content > div:first-child > h2{
-    font-size:clamp(26px,3.2vw,36px)!important;
+
+  #app section#sobre .section-content > div:first-child > h2,
+  #app section#voluntarios .vhead h2{
     font-family:"Bricolage Grotesque",Figtree,system-ui,sans-serif!important;
+    font-size:clamp(26px,3.2vw,36px)!important;
     font-weight:700!important;
     line-height:1.08!important;
     letter-spacing:-.02em!important;
+  }
+
+  #app section#sobre .section-content > div:first-child > h2{
     white-space:nowrap!important;
     margin:0 0 .67em!important;
   }
+
+  #app section#sobre .section-content > div:first-child > h2 em{
+    font:inherit!important;
+  }
+
   #app section#sobre > .wrap.section-content > .help#ajudar{
     position:static!important;
     top:auto!important;
@@ -1383,6 +1393,7 @@ main#app .about .help .help-email-row a{
     align-self:start!important;
   }
 }
+
 @media (max-width:820px){
   #app section#sobre > .wrap.section-content > .help#ajudar{
     position:static!important;
@@ -1392,10 +1403,9 @@ main#app .about .help .help-email-row a{
     transform:none!important;
   }
 }
+
 #app section#sobre .about-left-card,
 #app section#sobre .help > div{
   background:rgba(20,31,27,.48)!important;
-  border:1px solid rgba(206,224,211,.12)!important;
-}  background:rgba(20,31,27,.48)!important;
   border:1px solid rgba(206,224,211,.12)!important;
 }
