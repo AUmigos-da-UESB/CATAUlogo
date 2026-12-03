@@ -998,3 +998,10 @@
  #app .about .help-emails{display:flex!important;align-items:center!important;flex-wrap:wrap!important;gap:5px!important;margin-top:10px!important;font-size:11px!important}
  #app .about .help-emails>a{overflow-wrap:anywhere!important}
 }
+@media(max-width:620px){
+ #app .about .about-left-card{background:rgba(20,31,27,.68)!important;border:1px solid rgba(206,224,211,.12)!important;border-radius:16px!important;padding:16px!important;gap:12px!important}
+ #app .about .about-left-card>svg{width:24px!important;height:24px!important;flex:0 0 24px!important}
+ #app .about .help>div>p{display:grid!important;gap:7px!important;min-width:0!important}
+ #app .about .help .help-email-row{font-size:11px!important;line-height:1.55!important}
+ #app .about .help .help-email-row a{overflow-wrap:anywhere!important}
+}
