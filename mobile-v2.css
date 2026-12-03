@@ -1027,3 +1027,14 @@
  main#app .about .help>div>p>span{font-size:12px!important}
  main#app .about .help .help-email-row{font-size:11px!important}
 }
+
+@media(max-width:820px){
+ .about .help{margin-top:0!important}
+ .about .about-left-card,.about .help>div{
+  background:var(--card)!important;
+  border:1px solid rgba(206,224,211,.12)!important;
+  border-radius:16px!important;
+ }
+ .about .about-left-card b,.about .help>div>p>b{color:#f4f5f2!important;font-weight:700!important}
+ .about .help .help-email-row a{color:var(--acc)!important}
+}
