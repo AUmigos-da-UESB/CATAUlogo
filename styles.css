@@ -1472,3 +1472,17 @@ section.about .help > div > p{
     margin-top:0!important;
   }
 }
+
+
+/* SOBRE — ajuste final de proporção e alinhamento entre as duas colunas.
+   A coluna direita começa no mesmo eixo dos cartões esquerdos e ganha
+   alguns pixels de altura distribuídos igualmente entre os quatro cartões. */
+@media (min-width: 821px) {
+  #app section#sobre > .wrap.section-content > .help#ajudar {
+    top: 159px !important;
+  }
+  #app section#sobre > .wrap.section-content > .help#ajudar > div {
+    padding-top: 19.5px !important;
+    padding-bottom: 19.5px !important;
+  }
+}
