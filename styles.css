@@ -1218,3 +1218,12 @@ body.bg-motion-on,body.bg-motion-off{animation:none!important}
 .about .amigo-emails>a{width:max-content;max-width:100%;color:var(--mut);text-decoration:underline;overflow-wrap:anywhere}
 .about .amigo-emails>span{color:var(--mut);font-size:14px}
 @media(max-width:760px){.about .about-left-cards{gap:12px}.about .about-left-card{padding:16px}}
+
+/* Cartão de contato na coluna direita, junto às formas de apoio. */
+.about .help>.amigo{display:grid;gap:8px;margin:0 0 2px;padding:18px 20px;background:var(--card);border:1px solid rgba(206,224,211,.12);border-radius:18px;box-sizing:border-box}
+.about .help>.amigo>b{display:block;line-height:1.25}
+.about .help>.amigo>span{display:block;color:var(--mut);font-size:15px;line-height:1.5}
+.about .help>.amigo .amigo-emails{display:grid;gap:5px;margin-top:5px}
+.about .help>.amigo .amigo-emails>b{margin:0 0 2px}
+.about .help>.amigo .amigo-emails>a{width:max-content;max-width:100%;color:var(--mut);text-decoration:underline;overflow-wrap:anywhere}
+.about .help>.amigo .amigo-emails>span{color:var(--mut);font-size:14px}
