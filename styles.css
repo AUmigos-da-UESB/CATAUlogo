@@ -1402,3 +1402,39 @@ main#app .about .help .help-email-row a{
 }
 .about .help>div>p>span{color:var(--mut)!important}
 .about .help .help-email-row a{color:var(--acc)!important}
+
+
+/* Correção estrutural da seção Sobre — desktop. */
+@media screen and (min-width:821px){
+  section.about > .wrap.section-content{
+    display:grid!important;
+    grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;
+    align-items:start!important;
+  }
+  section.about > .wrap.section-content > .help{
+    margin-top:168px!important;
+    transform:none!important;
+    align-self:start!important;
+  }
+}
+section.about .about-left-cards .about-left-card b,
+section.about .help > div > p > b{
+  color:#f4f5f2!important;
+  font-weight:700!important;
+}
+section.about .help .help-email-row a{
+  color:var(--acc)!important;
+}
+section.about .help > div{
+  display:flex!important;
+  align-items:flex-start!important;
+}
+section.about .help > div > svg{
+  flex:0 0 26px!important;
+  width:26px!important;height:26px!important;
+}
+section.about .help > div > p{
+  flex:1 1 0!important;
+  min-width:0!important;
+  margin:0!important;
+}
