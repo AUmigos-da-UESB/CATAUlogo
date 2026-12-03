@@ -964,3 +964,13 @@
     flex-basis:22px!important;
   }
 }
+
+/* Cartões: última prioridade após os refinamentos mobile anteriores. */
+@media(max-width:620px){
+ #app #catalogo .animal-grid.grid{align-items:stretch!important;grid-auto-rows:1fr!important}
+ #app #catalogo .animal-grid.grid>.card{display:flex!important;flex-direction:column!important;height:auto!important;min-height:0!important;max-height:none!important;overflow:hidden!important}
+ #app #catalogo .animal-grid.grid>.card>.ph{flex:0 0 auto!important;min-height:0!important}
+ #app #catalogo .animal-grid.grid>.card>.bd{display:flex!important;flex:1 1 auto!important;flex-direction:column!important;height:auto!important;min-height:0!important;max-height:none!important;overflow:visible!important;box-sizing:border-box!important}
+ #app #catalogo .animal-grid.grid .card-title-row,#app #catalogo .animal-grid.grid .card-status-row,#app #catalogo .animal-grid.grid .meta{min-width:0!important;max-width:100%!important;overflow-wrap:anywhere!important;white-space:normal!important}
+ #app #catalogo .animal-grid.grid .badge{white-space:normal!important;max-width:100%!important;line-height:1.25!important}
+}
