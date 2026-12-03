@@ -1358,166 +1358,38 @@ main#app .about .help .help-email-row a{
 }
 
 
-/* Correção visual da seção Sobre: coluna direita começa na altura dos cartões. */
-@media(min-width:821px){
-  .about .wrap.section-content{align-items:start!important}
-  .about .wrap.section-content>.help{
-    margin-top:166px!important;
-    align-self:start!important;
-  }
-}
-.about .about-left-card{
-  background:var(--card)!important;
-  border:1px solid rgba(206,224,211,.12)!important;
-  border-radius:18px!important;
-}
-.about .help>div{
-  background:var(--card)!important;
-  border:1px solid rgba(206,224,211,.12)!important;
-  border-radius:18px!important;
-  display:flex!important;
-  align-items:flex-start!important;
-  gap:16px!important;
-  padding:18px 20px!important;
-}
-.about .about-left-card b,
-.about .help>div>p>b{
-  color:#f4f5f2!important;
-  font-weight:700!important;
-}
-.about .help>div>svg,
-.about .about-left-card>svg{
-  width:26px!important;height:26px!important;
-  flex:0 0 26px!important;
-  margin:2px 0 0!important;
-}
-.about .help>div>p{
-  display:flex!important;
-  flex-direction:column!important;
-  align-items:flex-start!important;
-  gap:7px!important;
-  flex:1 1 auto!important;
-  min-width:0!important;
-  margin:0!important;
-}
-.about .help>div>p>span{color:var(--mut)!important}
-.about .help .help-email-row a{color:var(--acc)!important}
-
-
-/* Correção estrutural da seção Sobre — desktop. */
-@media screen and (min-width:821px){
-  section.about > .wrap.section-content{
+/* Seção Sobre — regras consolidadas para título e alinhamento desktop. */
+@media (min-width:821px){
+  #app section#sobre > .wrap.section-content{
     display:grid!important;
     grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;
     align-items:start!important;
   }
-  section.about > .wrap.section-content > .help{
-    margin-top:168px!important;
-    transform:none!important;
-    align-self:start!important;
-  }
-}
-section.about .about-left-cards .about-left-card b,
-section.about .help > div > p > b{
-  color:#f4f5f2!important;
-  font-weight:700!important;
-}
-section.about .help .help-email-row a{
-  color:var(--acc)!important;
-}
-section.about .help > div{
-  display:flex!important;
-  align-items:flex-start!important;
-}
-section.about .help > div > svg{
-  flex:0 0 26px!important;
-  width:26px!important;height:26px!important;
-}
-section.about .help > div > p{
-  flex:1 1 0!important;
-  min-width:0!important;
-  margin:0!important;
-}
-
-
-/* SOBRE — overrides finais com seletores ancorados no container real. */
-@media (min-width:821px){
   #app section#sobre > .wrap.section-content > .help#ajudar{
-    position:relative!important;
-    top:166px!important;
-    margin-top:0!important;
+    position:static!important;
+    margin-top:159px!important;
+    padding-top:0!important;
     transform:none!important;
     align-self:start!important;
   }
-}
-#app section#sobre .about-left-card > div > b,
-#app section#sobre .help > div > p > b{
-  color:#f4f5f2!important;
-  -webkit-text-fill-color:#f4f5f2!important;
-  opacity:1!important;
-  font-weight:700!important;
-}
-#app section#sobre .help .help-email-row a,
-#app section#sobre .help a[href^="mailto:"]{
-  color:#f08b4e!important;
-  -webkit-text-fill-color:#f08b4e!important;
-  text-decoration-color:#f08b4e!important;
-  font-weight:400!important;
-  opacity:1!important;
+  #app section#sobre .section-content > div:first-child > h2{
+    font-size:clamp(28px,3.4vw,40px)!important;
+    line-height:1.15!important;
+    letter-spacing:normal!important;
+    white-space:nowrap!important;
+    margin-top:0!important;
+  }
 }
 @media (max-width:820px){
   #app section#sobre > .wrap.section-content > .help#ajudar{
     position:static!important;
-    top:auto!important;
     margin-top:0!important;
-  }
-}
-
-
-/* SOBRE — ajuste final de proporção e alinhamento entre as duas colunas.
-   A coluna direita começa no mesmo eixo dos cartões esquerdos e ganha
-   alguns pixels de altura distribuídos igualmente entre os quatro cartões. */
-@media (min-width: 821px) {
-  #app section#sobre > .wrap.section-content > .help#ajudar {
-    top: 159px !important;
-  }
-  #app section#sobre > .wrap.section-content > .help#ajudar > div {
-    padding-top: 19.5px !important;
-    padding-bottom: 19.5px !important;
-  }
-}
-
-
-/* Seção Sobre: título em uma linha e cartões com fundo translúcido padronizado. */
-@media (min-width: 1100px){
-  #app section#sobre .section-content > div:first-child > h2{
-    white-space:nowrap!important;
-    font-size:clamp(25px,2.05vw,36px)!important;
-    line-height:1.12!important;
-    letter-spacing:-.035em!important;
+    padding-top:0!important;
+    transform:none!important;
   }
 }
 #app section#sobre .about-left-card,
 #app section#sobre .help > div{
   background:rgba(20,31,27,.48)!important;
   border:1px solid rgba(206,224,211,.12)!important;
-}
-
-
-/* Seção Sobre — alinhamento recalculado após o título passar a uma linha. */
-@media (min-width:821px){
-  #app section#sobre > .wrap.section-content > .help#ajudar{
-    position:static!important;
-    top:auto!important;
-    margin-top:calc(1.15em + 30px)!important;
-    padding-top:0!important;
-    transform:none!important;
-    align-self:start!important;
-  }
-}
-#app section#sobre h2{
-  font-size:clamp(28px,3.4vw,40px)!important;
-  line-height:1.15!important;
-  letter-spacing:normal!important;
-  white-space:nowrap!important;
 }
