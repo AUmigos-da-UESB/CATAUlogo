@@ -295,7 +295,7 @@ function home(){
  <p style="margin-top:18px">${et("aboutText1",SITE.aboutText1)}</p>
  <p>${et("aboutText2",SITE.aboutText2)}</p>
  <div class="amigo"><b>${et("contactTitle",SITE.contactTitle)}</b><span>${et("contactText",SITE.contactText)}</span>
-  <div class="soc"><a class="btn gradient-flow" id="lig" href="https://www.instagram.com/amigopet.vca/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r=".6"/></svg>Instagram</a></div></div>
+  <div class="amigo-emails"><b>Envie para:</b><a href="mailto:${esc(SITE.email1)}">${et("email1",SITE.email1)}</a><span>ou</span><a href="mailto:${esc(SITE.email2)}">${et("email2",SITE.email2)}</a></div></div>
 </div>
 <div class="help help-cards" id="ajudar">
  <article class="help-card"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-8-5-8-11a4.5 4.5 0 018-2.5A4.5 4.5 0 0120 10c0 6-8 11-8 11z"/></svg><div><b>${et("rightTextTitle",SITE.rightTextTitle)}</b><span>${et("rightText",SITE.rightText)}</span></div></article>
@@ -341,7 +341,7 @@ function openBackLightbox(index){
  box._close=closeLightbox;box.querySelector(".back-lightbox-close").onclick=closeLightbox;
  box.addEventListener("click",ev=>{if(!ev.target.closest(".back-lightbox-media,.back-lightbox-info,.back-lightbox-nav,.back-lightbox-close,.back-lightbox-count"))closeLightbox()});
  const inner=box.querySelector(".back-lightbox-inner");
- const fitPhoto=()=>{const naturalW=img.naturalWidth||3,naturalH=img.naturalHeight||2,maxH=Math.min(window.innerHeight*.68,700),maxW=Math.max(180,Math.min(1100,window.innerWidth-150)),ratio=naturalW/naturalH,w=Math.max(180,Math.min(maxW,maxH*ratio)),h=Math.min(maxH,w/ratio);main.style.width=w+"px";main.style.height=h+"px";inner.style.gridTemplateColumns=`44px minmax(0, ${w}px) 44px`};
+ const fitPhoto=()=>{const naturalW=img.naturalWidth||3,naturalH=img.naturalHeight||2,maxH=Math.min(window.innerHeight*.68,700),maxW=Math.max(180,Math.min(1100,window.innerWidth-150)),ratio=naturalW/naturalH,w=Math.max(180,Math.min(maxW,maxH*ratio)),h=Math.min(maxH,w/ratio);main.style.setProperty("width",w+"px","important");main.style.setProperty("height",h+"px","important");inner.style.setProperty("grid-template-columns",`44px minmax(0, ${w}px) 44px`,"important")};
  img.addEventListener("load",fitPhoto);box._resizePhoto=fitPhoto;window.addEventListener("resize",fitPhoto);
  box._galleryKey=e=>{if(e.key==="ArrowLeft")show(current-1);if(e.key==="ArrowRight")show(current+1);if(e.key==="Escape")closeLightbox()};
  document.addEventListener("keydown",box._galleryKey);document.body.style.overflow="hidden";document.body.appendChild(box);show(current);
