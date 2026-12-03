@@ -1242,3 +1242,63 @@ body.bg-motion-on,body.bg-motion-off{animation:none!important}
 .about .help>div>p{display:grid!important;gap:8px!important;min-width:0!important;flex:1!important}
 .about .help .help-email-row{display:inline!important;color:var(--mut)!important;font-weight:400!important;font-size:14px!important;line-height:1.6!important}
 .about .help .help-email-row a{color:var(--mut)!important;font-weight:400!important;text-decoration:underline!important;text-underline-offset:3px!important;overflow-wrap:anywhere!important}
+
+
+/* Ajuste definitivo de hierarquia, alinhamento e contatos da seção institucional. */
+#app .about .about-left-card b,
+#app .about .help > div > p > b{
+  color:#f4f5f2!important;
+  font-weight:700!important;
+}
+#app .about .help > div{
+  display:flex!important;
+  align-items:flex-start!important;
+  gap:14px!important;
+  padding:20px!important;
+}
+#app .about .help > div > svg{
+  width:24px!important;
+  height:24px!important;
+  flex:0 0 24px!important;
+  margin:1px 0 0!important;
+}
+#app .about .help > div > p{
+  display:flex!important;
+  flex:1 1 auto!important;
+  flex-direction:column!important;
+  align-items:flex-start!important;
+  gap:7px!important;
+  min-width:0!important;
+  max-width:none!important;
+  margin:0!important;
+}
+#app .about .help > div > p > span{
+  display:block!important;
+  color:var(--mut)!important;
+  font-size:15px!important;
+  line-height:1.5!important;
+}
+#app .about .help .help-email-row{
+  display:inline-flex!important;
+  flex-direction:row!important;
+  align-items:baseline!important;
+  flex-wrap:nowrap!important;
+  gap:5px!important;
+  width:max-content!important;
+  max-width:100%!important;
+  margin-top:2px!important;
+  color:var(--mut)!important;
+  font-size:14px!important;
+  line-height:1.5!important;
+  white-space:nowrap!important;
+}
+#app .about .help .help-email-row a{
+  display:inline!important;
+  color:var(--mut)!important;
+  font-weight:400!important;
+  text-decoration:underline!important;
+  text-underline-offset:3px!important;
+  white-space:nowrap!important;
+}
+#app .about .help .help-email-row a,
+#app .about .help .help-email-row{overflow-wrap:normal!important}
