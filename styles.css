@@ -1438,3 +1438,37 @@ section.about .help > div > p{
   min-width:0!important;
   margin:0!important;
 }
+
+
+/* SOBRE — overrides finais com seletores ancorados no container real. */
+@media (min-width:821px){
+  #app section#sobre > .wrap.section-content > .help#ajudar{
+    position:relative!important;
+    top:166px!important;
+    margin-top:0!important;
+    transform:none!important;
+    align-self:start!important;
+  }
+}
+#app section#sobre .about-left-card > div > b,
+#app section#sobre .help > div > p > b{
+  color:#f4f5f2!important;
+  -webkit-text-fill-color:#f4f5f2!important;
+  opacity:1!important;
+  font-weight:700!important;
+}
+#app section#sobre .help .help-email-row a,
+#app section#sobre .help a[href^="mailto:"]{
+  color:#f08b4e!important;
+  -webkit-text-fill-color:#f08b4e!important;
+  text-decoration-color:#f08b4e!important;
+  font-weight:400!important;
+  opacity:1!important;
+}
+@media (max-width:820px){
+  #app section#sobre > .wrap.section-content > .help#ajudar{
+    position:static!important;
+    top:auto!important;
+    margin-top:0!important;
+  }
+}
