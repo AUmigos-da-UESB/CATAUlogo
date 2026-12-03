@@ -1203,3 +1203,18 @@ body.bg-motion-on,body.bg-motion-off{animation:none!important}
 #app .about .help-cards .help-instagram-link{display:inline-flex;width:max-content;max-width:100%;margin-top:4px;color:var(--ink);font-size:13px;font-weight:700;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
 #app .about .help-cards .help-instagram-link[aria-disabled="true"]{opacity:.55;pointer-events:none;text-decoration:none}
 @media(max-width:760px){#app .about .help.help-cards{grid-template-columns:1fr!important}#app .about .help-cards .help-card{min-height:0!important;padding:16px!important}}
+
+
+/* Cartões institucionais da coluna esquerda — espelham o estilo da coluna direita. */
+.about .about-left-cards{display:grid;gap:14px;margin-top:16px}
+.about .about-left-card{display:flex;align-items:flex-start;gap:16px;min-width:0;padding:18px 20px;background:var(--card);border:1px solid rgba(206,224,211,.12);border-radius:18px;box-sizing:border-box}
+.about .about-left-card>svg{width:26px;height:26px;flex:0 0 26px;margin-top:2px;fill:none;stroke:var(--acc);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.about .about-left-card>div{display:grid;gap:7px;min-width:0}
+.about .about-left-card b{display:block;line-height:1.25}
+.about .about-left-card span{display:block;color:var(--mut);font-size:15px;line-height:1.5;overflow-wrap:anywhere}
+.about .about-left-card a{display:inline-flex;width:max-content;max-width:100%;margin-top:3px;color:var(--ink);font-size:14px;font-weight:700;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+.about .amigo-emails{display:grid;gap:5px;margin-top:10px}
+.about .amigo-emails>b{margin-top:2px}
+.about .amigo-emails>a{width:max-content;max-width:100%;color:var(--mut);text-decoration:underline;overflow-wrap:anywhere}
+.about .amigo-emails>span{color:var(--mut);font-size:14px}
+@media(max-width:760px){.about .about-left-cards{gap:12px}.about .about-left-card{padding:16px}}
