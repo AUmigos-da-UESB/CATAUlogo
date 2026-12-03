@@ -1356,3 +1356,49 @@ main#app .about .help .help-email-row a{
   text-underline-offset:3px!important;white-space:normal!important;
   overflow-wrap:anywhere!important;
 }
+
+
+/* Correção visual da seção Sobre: coluna direita começa na altura dos cartões. */
+@media(min-width:821px){
+  .about .wrap.section-content{align-items:start!important}
+  .about .wrap.section-content>.help{
+    margin-top:166px!important;
+    align-self:start!important;
+  }
+}
+.about .about-left-card{
+  background:var(--card)!important;
+  border:1px solid rgba(206,224,211,.12)!important;
+  border-radius:18px!important;
+}
+.about .help>div{
+  background:var(--card)!important;
+  border:1px solid rgba(206,224,211,.12)!important;
+  border-radius:18px!important;
+  display:flex!important;
+  align-items:flex-start!important;
+  gap:16px!important;
+  padding:18px 20px!important;
+}
+.about .about-left-card b,
+.about .help>div>p>b{
+  color:#f4f5f2!important;
+  font-weight:700!important;
+}
+.about .help>div>svg,
+.about .about-left-card>svg{
+  width:26px!important;height:26px!important;
+  flex:0 0 26px!important;
+  margin:2px 0 0!important;
+}
+.about .help>div>p{
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:flex-start!important;
+  gap:7px!important;
+  flex:1 1 auto!important;
+  min-width:0!important;
+  margin:0!important;
+}
+.about .help>div>p>span{color:var(--mut)!important}
+.about .help .help-email-row a{color:var(--acc)!important}
