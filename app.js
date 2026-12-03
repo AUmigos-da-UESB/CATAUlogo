@@ -327,7 +327,7 @@ function openBackLightbox(index){
  const palette=["#172820","#1b2925","#20272b","#29231f","#20252d","#29231f","#1d2b29","#29251f"];
  function show(n){
   current=(n+items.length)%items.length;const b=items[current];const src=PREV[b.src]||assetUrl(b.src);
-  img.src=src;img.alt=b.alt||`Bastidores do documentário ${current+1}`;
+  img.src=src;img.alt=b.alt||`Bastidores do documentário ${current+1}`;if(img.complete)requestAnimationFrame(fitPhoto);
   const info=box.querySelector(".back-lightbox-info");
   info.style.setProperty("--back-info-tone",palette[current%palette.length]);
   const credit=box.querySelector(".back-lightbox-credit");
@@ -341,7 +341,7 @@ function openBackLightbox(index){
  box._close=closeLightbox;box.querySelector(".back-lightbox-close").onclick=closeLightbox;
  box.addEventListener("click",ev=>{if(!ev.target.closest(".back-lightbox-media,.back-lightbox-info,.back-lightbox-nav,.back-lightbox-close,.back-lightbox-count"))closeLightbox()});
  const inner=box.querySelector(".back-lightbox-inner");
- const fitPhoto=()=>{const naturalW=img.naturalWidth||3,naturalH=img.naturalHeight||2,maxH=Math.min(window.innerHeight*.68,700),maxW=Math.max(180,Math.min(1100,window.innerWidth-150)),ratio=naturalW/naturalH,w=Math.max(180,Math.min(maxW,maxH*ratio)),h=Math.min(maxH,w/ratio);main.style.setProperty("width",w+"px","important");main.style.setProperty("height",h+"px","important");inner.style.setProperty("grid-template-columns",`44px minmax(0, ${w}px) 44px`,"important")};
+ const fitPhoto=()=>{const naturalW=img.naturalWidth||3,naturalH=img.naturalHeight||2,maxH=Math.min(window.innerHeight*.68,700),maxW=Math.max(180,Math.min(1100,window.innerWidth-150)),ratio=naturalW/naturalH,w=Math.max(180,Math.min(maxW,maxH*ratio)),h=Math.min(maxH,w/ratio),navW=window.innerWidth<=620?34:44;main.style.setProperty("width",w+"px","important");main.style.setProperty("height",h+"px","important");inner.style.setProperty("grid-template-columns",`${navW}px minmax(0, ${w}px) ${navW}px`,"important")};
  img.addEventListener("load",fitPhoto);box._resizePhoto=fitPhoto;window.addEventListener("resize",fitPhoto);
  box._galleryKey=e=>{if(e.key==="ArrowLeft")show(current-1);if(e.key==="ArrowRight")show(current+1);if(e.key==="Escape")closeLightbox()};
  document.addEventListener("keydown",box._galleryKey);document.body.style.overflow="hidden";document.body.appendChild(box);show(current);
