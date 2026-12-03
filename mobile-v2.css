@@ -1017,3 +1017,13 @@
  #app .about .help .help-email-row{display:inline-flex!important;flex-direction:row!important;flex-wrap:nowrap!important;align-items:baseline!important;gap:4px!important;max-width:100%!important;margin-top:2px!important;font-size:10px!important;white-space:nowrap!important}
  #app .about .help .help-email-row a{display:inline!important;font-size:10px!important;white-space:nowrap!important}
 }
+
+
+@media(max-width:760px){
+ main#app .about .about-left-card{padding:16px!important;gap:12px!important}
+ main#app .about .about-left-card>svg,
+ main#app .about .help>div>svg{width:22px!important;height:22px!important;flex-basis:22px!important}
+ main#app .about .help>div{padding:16px!important;gap:12px!important}
+ main#app .about .help>div>p>span{font-size:12px!important}
+ main#app .about .help .help-email-row{font-size:11px!important}
+}
