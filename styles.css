@@ -1502,3 +1502,22 @@ section.about .help > div > p{
   background:rgba(20,31,27,.48)!important;
   border:1px solid rgba(206,224,211,.12)!important;
 }
+
+
+/* Seção Sobre — alinhamento recalculado após o título passar a uma linha. */
+@media (min-width:821px){
+  #app section#sobre > .wrap.section-content > .help#ajudar{
+    position:static!important;
+    top:auto!important;
+    margin-top:calc(1.15em + 30px)!important;
+    padding-top:0!important;
+    transform:none!important;
+    align-self:start!important;
+  }
+}
+#app section#sobre h2{
+  font-size:clamp(28px,3.4vw,40px)!important;
+  line-height:1.15!important;
+  letter-spacing:normal!important;
+  white-space:nowrap!important;
+}
