@@ -737,3 +737,18 @@
  }
  #app #catalogo #grid .card .bd>*{min-width:0!important;max-width:100%!important;overflow-wrap:anywhere!important}
 }
+
+
+/* Última camada: impedir que regras mobile anteriores limitem a altura dos cartões. */
+@media(max-width:620px){
+ #app #catalogo #grid.animal-grid{align-items:stretch!important;grid-auto-rows:1fr!important}
+ #app #catalogo #grid.animal-grid>.card{display:flex!important;flex-direction:column!important;height:auto!important;min-height:0!important;max-height:none!important;overflow:hidden!important}
+ #app #catalogo #grid.animal-grid>.card>.bd{display:flex!important;flex:1 1 auto!important;flex-direction:column!important;height:auto!important;min-height:0!important;max-height:none!important;overflow:visible!important}
+ #app #catalogo #grid.animal-grid .card-title-row,#app #catalogo #grid.animal-grid .card-status-row,#app #catalogo #grid.animal-grid .meta{min-width:0!important;max-width:100%!important;overflow-wrap:anywhere!important;white-space:normal!important}
+ #app #catalogo #grid.animal-grid .badge{white-space:normal!important;max-width:100%!important;line-height:1.25!important}
+}
+#app .amigo .amigo-emails{display:grid;gap:5px;margin-top:10px;font-size:14px}
+#app .amigo .amigo-emails>b{color:var(--ink)}
+#app .amigo .amigo-emails>a{width:max-content;max-width:100%;color:var(--mut);text-decoration:underline;overflow-wrap:anywhere}
+#app .amigo .amigo-emails>span{color:var(--mut);font-size:13px}
+@media(max-width:620px){#app .amigo .amigo-emails{font-size:13px}}
