@@ -1005,3 +1005,15 @@
  #app .about .help .help-email-row{font-size:11px!important;line-height:1.55!important}
  #app .about .help .help-email-row a{overflow-wrap:anywhere!important}
 }
+
+/* Hierarquia e alinhamento dos cartões institucionais no mobile. */
+@media(max-width:620px){
+ #app .about .about-left-card b,
+ #app .about .help > div > p > b{color:#f4f5f2!important;font-weight:700!important}
+ #app .about .help > div{align-items:flex-start!important;gap:11px!important;padding:16px!important}
+ #app .about .help > div > svg{width:21px!important;height:21px!important;flex:0 0 21px!important;margin:1px 0 0!important}
+ #app .about .help > div > p{display:flex!important;flex-direction:column!important;gap:6px!important;min-width:0!important;max-width:none!important;margin:0!important}
+ #app .about .help > div > p > span{display:block!important;font-size:11px!important;line-height:1.5!important}
+ #app .about .help .help-email-row{display:inline-flex!important;flex-direction:row!important;flex-wrap:nowrap!important;align-items:baseline!important;gap:4px!important;max-width:100%!important;margin-top:2px!important;font-size:10px!important;white-space:nowrap!important}
+ #app .about .help .help-email-row a{display:inline!important;font-size:10px!important;white-space:nowrap!important}
+}
