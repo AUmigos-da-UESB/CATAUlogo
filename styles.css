@@ -1368,7 +1368,7 @@ main#app .about .help .help-email-row a{
 
   #app section#sobre .section-content > div:first-child > h2{
     font-family:"Bricolage Grotesque",Figtree,system-ui,sans-serif!important;
-    font-size:clamp(30px,3.8vw,42px)!important;
+    font-size:clamp(36px,4.4vw,50px)!important;
     font-weight:700!important;
     line-height:1.08!important;
     letter-spacing:-.02em!important;
@@ -1383,7 +1383,7 @@ main#app .about .help .help-email-row a{
   #app section#sobre > .wrap.section-content > .help#ajudar{
     position:static!important;
     top:auto!important;
-    margin-top:calc(clamp(30px,3.8vw,42px) * 1.08 + 16px)!important;
+    margin-top:calc(clamp(36px,4.4vw,50px) * 1.08 + 16px)!important;
     padding-top:0!important;
     transform:none!important;
     align-self:start!important;
