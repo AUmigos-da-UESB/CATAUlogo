@@ -1233,3 +1233,12 @@ body.bg-motion-on,body.bg-motion-off{animation:none!important}
 .about .help-emails>b{margin-right:2px}
 .about .help-emails>a{color:var(--mut);text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
 .about .help-emails>span{color:var(--mut)}
+
+/* Padronização dos oito cartões institucionais. */
+.about .about-left-card{background:rgba(20,31,27,.68)!important;border:1px solid rgba(206,224,211,.12)!important;border-radius:20px!important;gap:14px!important;padding:20px!important}
+.about .about-left-card>svg{width:24px!important;height:24px!important;flex:0 0 24px!important;margin:1px 0 0!important}
+.about .about-left-card b,.about .help b{color:var(--ink)!important;font-weight:700!important}
+.about .help>div{align-items:flex-start!important}
+.about .help>div>p{display:grid!important;gap:8px!important;min-width:0!important;flex:1!important}
+.about .help .help-email-row{display:inline!important;color:var(--mut)!important;font-weight:400!important;font-size:14px!important;line-height:1.6!important}
+.about .help .help-email-row a{color:var(--mut)!important;font-weight:400!important;text-decoration:underline!important;text-underline-offset:3px!important;overflow-wrap:anywhere!important}
