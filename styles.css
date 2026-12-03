@@ -1486,3 +1486,19 @@ section.about .help > div > p{
     padding-bottom: 19.5px !important;
   }
 }
+
+
+/* Seção Sobre: título em uma linha e cartões com fundo translúcido padronizado. */
+@media (min-width: 1100px){
+  #app section#sobre .section-content > div:first-child > h2{
+    white-space:nowrap!important;
+    font-size:clamp(25px,2.05vw,36px)!important;
+    line-height:1.12!important;
+    letter-spacing:-.035em!important;
+  }
+}
+#app section#sobre .about-left-card,
+#app section#sobre .help > div{
+  background:rgba(20,31,27,.48)!important;
+  border:1px solid rgba(206,224,211,.12)!important;
+}
