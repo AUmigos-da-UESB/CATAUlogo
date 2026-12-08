@@ -1144,3 +1144,32 @@
     display:none!important;
   }
 }
+
+
+/* Correção tipográfica mobile: preserva o tamanho dos cartões superiores
+   e reduz somente a tipografia dos quatro cartões de ajuda inferiores. */
+@media (max-width:760px){
+  /* Cartões superiores: restaurar a escala de leitura anterior. */
+  #app .about .about-left-card b{
+    font-size:16px!important;
+    line-height:1.3!important;
+  }
+  #app .about .about-left-card span{
+    font-size:15px!important;
+    line-height:1.5!important;
+  }
+
+  /* Cartões inferiores: igualar título e descrição aos superiores. */
+  #app .about .help:not(.help-cards)>div>p>b{
+    font-family:Figtree,system-ui,sans-serif!important;
+    font-size:16px!important;
+    font-weight:700!important;
+    line-height:1.3!important;
+  }
+  #app .about .help:not(.help-cards)>div>p>span{
+    font-family:Figtree,system-ui,sans-serif!important;
+    font-size:15px!important;
+    font-weight:400!important;
+    line-height:1.5!important;
+  }
+}
