@@ -888,3 +888,30 @@
     word-break:normal!important;
   }
 }
+
+
+/* Hierarquia tipográfica correta: o contêiner real do site é main#app. */
+@media screen and (max-width:760px){
+  main#app section#sobre .about-left-cards .about-left-card > div > b,
+  main#app section#sobre .help#ajudar > div > p > b{
+    display:block!important;
+    font-size:16px!important;
+    line-height:1.25!important;
+    font-weight:700!important;
+  }
+  main#app section#sobre .about-left-cards .about-left-card > div > span,
+  main#app section#sobre .about-left-cards .about-left-card > div > a,
+  main#app section#sobre .help#ajudar > div > p > span{
+    font-size:12px!important;
+    line-height:1.45!important;
+    font-weight:400!important;
+  }
+  main#app section#sobre .help#ajudar .help-email-row,
+  main#app section#sobre .help#ajudar .help-email-label,
+  main#app section#sobre .help#ajudar .help-email-or,
+  main#app section#sobre .help#ajudar .help-email-row a{
+    font-size:12px!important;
+    line-height:1.4!important;
+    font-weight:400!important;
+  }
+}
