@@ -1049,23 +1049,30 @@
 /* Tipografia e ocupação da tela — seção Sobre, exclusivamente mobile. */
 @media (max-width:620px){
   /* Subtítulos com hierarquia uniforme e ligeiramente mais legíveis. */
-  #app .about .about-left-card b,
+  #app .about .about-left-card b{
+    display:block!important;
+    font-family:Figtree,system-ui,sans-serif!important;
+    font-size:12px!important;
+    font-weight:700!important;
+    line-height:1.3!important;
+    margin:0!important;
+  }
   #app .about .help > div > p > b{
     display:block!important;
     font-family:Figtree,system-ui,sans-serif!important;
-    font-size:13px!important;
+    font-size:12px!important;
     font-weight:700!important;
     line-height:1.3!important;
     margin:0!important;
   }
 
-  /* Texto corrido padronizado entre os cartões das duas colunas. */
+  /* Textos descritivos dos dois grupos usam a mesma escala. */
   #app .about .about-left-card span,
   #app .about .help > div > p > span{
     font-family:Figtree,system-ui,sans-serif!important;
-    font-size:12px!important;
+    font-size:11px!important;
     font-weight:400!important;
-    line-height:1.48!important;
+    line-height:1.5!important;
   }
 
   #app .about .about-left-card a{
