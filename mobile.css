@@ -843,3 +843,48 @@
     font-size:12px!important;line-height:1.45!important;
   }
 }
+
+
+/* Correção de hierarquia visual — seletor estrutural explícito, apenas mobile. */
+@media screen and (max-width:760px){
+  /* Títulos dos cartões: escala claramente superior. */
+  #app main#app section#sobre .about-left-cards .about-left-card > div > b,
+  #app section#sobre .help#ajudar > div > p > b{
+    display:block!important;
+    font-size:16px!important;
+    line-height:1.25!important;
+    font-weight:700!important;
+  }
+  /* Descrições: redução efetiva, aplicada diretamente aos nós de texto. */
+  #app section#sobre .about-left-cards .about-left-card > div > span,
+  #app section#sobre .about-left-cards .about-left-card > div > a,
+  #app section#sobre .help#ajudar > div > p > span{
+    font-size:11px!important;
+    line-height:1.45!important;
+    font-weight:400!important;
+  }
+  /* Contatos seguem a escala descritiva, mas permanecem legíveis e em linhas próprias. */
+  #app section#sobre .help#ajudar .help-email-row{
+    display:flex!important;
+    flex-direction:column!important;
+    align-items:flex-start!important;
+    gap:5px!important;
+    width:100%!important;
+    margin-top:10px!important;
+    font-size:11px!important;
+    line-height:1.4!important;
+  }
+  #app section#sobre .help#ajudar .help-email-label,
+  #app section#sobre .help#ajudar .help-email-or,
+  #app section#sobre .help#ajudar .help-email-row a{
+    display:block!important;
+    width:auto!important;
+    max-width:100%!important;
+    min-width:0!important;
+    font-size:11px!important;
+    line-height:1.4!important;
+    font-weight:400!important;
+    overflow-wrap:anywhere!important;
+    word-break:normal!important;
+  }
+}
