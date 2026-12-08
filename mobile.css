@@ -772,3 +772,25 @@
 #app .about .help-cards .help-instagram-link{display:inline-flex;width:max-content;max-width:100%;margin-top:4px;color:var(--ink);font-size:13px;font-weight:700;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
 #app .about .help-cards .help-instagram-link[aria-disabled="true"]{opacity:.55;pointer-events:none;text-decoration:none}
 @media(max-width:760px){#app .about .help.help-cards{grid-template-columns:1fr!important}#app .about .help-cards .help-card{min-height:0!important;padding:16px!important}}
+
+
+/* Ajuste tipográfico e organização dos contatos — somente mobile. */
+@media (max-width:620px){
+  #app .about #ajudar > div > p{font-size:15px!important;line-height:1.45!important;min-width:0!important}
+  #app .about #ajudar > div > p > b{font-size:16px!important;line-height:1.25!important}
+  #app .about #ajudar > div > p > span{font-size:15px!important;line-height:1.45!important}
+  #app .about #ajudar .help-email-row{
+    display:grid!important;grid-template-columns:max-content minmax(0,1fr)!important;
+    align-items:baseline!important;column-gap:7px!important;row-gap:5px!important;
+    width:100%!important;max-width:100%!important;margin-top:10px!important;
+    font-size:13px!important;line-height:1.35!important;
+  }
+  #app .about #ajudar .help-email-label,
+  #app .about #ajudar .help-email-or{font-size:13px!important;line-height:1.35!important;color:var(--mut)!important}
+  #app .about #ajudar .help-email-row a{
+    display:block!important;min-width:0!important;max-width:100%!important;
+    font-size:13px!important;line-height:1.35!important;overflow-wrap:anywhere!important;
+    word-break:normal!important;text-decoration-thickness:1px!important;
+    text-underline-offset:3px!important;
+  }
+}
