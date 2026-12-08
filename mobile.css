@@ -915,3 +915,33 @@
     font-weight:400!important;
   }
 }
+
+
+/* Padronização definitiva dos cartões Sobre: títulos destacados e descrições menores. */
+@media screen and (max-width:760px){
+  /* Todos os subtítulos dos cartões, tanto os da coluna esquerda quanto os cartões com ícones laranja. */
+  main#app #sobre .about-left-card b,
+  main#app #sobre #ajudar > div > p > b{
+    display:block!important;
+    font-size:16px!important;
+    line-height:1.25!important;
+    font-weight:700!important;
+  }
+  /* Texto corrido dos cartões: mesma escala em toda a seção. */
+  main#app #sobre .about-left-card > div > span,
+  main#app #sobre .about-left-card > div > a,
+  main#app #sobre #ajudar > div > p,
+  main#app #sobre #ajudar > div > p > span,
+  main#app #sobre #ajudar .help-email-row,
+  main#app #sobre #ajudar .help-email-label,
+  main#app #sobre #ajudar .help-email-or,
+  main#app #sobre #ajudar .help-email-row a{
+    font-size:12px!important;
+    line-height:1.45!important;
+    font-weight:400!important;
+  }
+  /* Evita que o texto dos links assuma peso/tamanho diferente do descritivo. */
+  main#app #sobre .about-left-card > div > a{
+    font-weight:600!important;
+  }
+}
