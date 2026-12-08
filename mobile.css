@@ -825,3 +825,21 @@
     white-space:normal!important;overflow-wrap:anywhere!important;word-break:normal!important;
   }
 }
+
+
+/* Hierarquia tipográfica da seção Sobre — somente telas mobile. */
+@media (max-width:760px){
+  #app section#sobre .about-left-card b,
+  #app section#sobre #ajudar > div > p > b{
+    font-size:15px!important;line-height:1.25!important;font-weight:700!important;
+  }
+  #app section#sobre .about-left-card span,
+  #app section#sobre .about-left-card a,
+  #app section#sobre #ajudar > div > p > span,
+  #app section#sobre #ajudar .help-email-row,
+  #app section#sobre #ajudar .help-email-label,
+  #app section#sobre #ajudar .help-email-or,
+  #app section#sobre #ajudar .help-email-row a{
+    font-size:12px!important;line-height:1.45!important;
+  }
+}
